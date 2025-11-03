@@ -1,0 +1,137 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 600px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #6C5CE7 0%, #00B4DB 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-content > p:nth-child(2) {
+  font-size: 24px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.hero-subtitle {
+  font-size: 16px;
+  color: #888;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+  border: none;
+  font-size: 16px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #6C5CE7 0%, #00B4DB 100%);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(108, 92, 231, 0.3);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #6C5CE7;
+  border: 2px solid #6C5CE7;
+}
+
+.btn-secondary:hover {
+  background: #6C5CE7;
+  color: white;
+}
+
+.hero-graphic {
+  position: relative;
+  height: 400px;
+}
+
+.gradient-ball {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.8;
+  animation: float 6s ease-in-out infinite;
+}
+
+.ball-1 {
+  width: 150px;
+  height: 150px;
+  background: linear-gradient(135deg, #FF6B6B, #FF8E8E);
+  top: 0;
+  left: 0;
+  animation-delay: 0s;
+}
+
+.ball-2 {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(135deg, #51CF66, #80FF80);
+  top: 50px;
+  right: 50px;
+  animation-delay: 2s;
+}
+
+.ball-3 {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, #0084FF, #00D4FF);
+  bottom: 20px;
+  left: 50px;
+  animation-delay: 4s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-30px);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 40px 20px;
+    min-height: auto;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .hero-content > p:nth-child(2) {
+    font-size: 18px;
+  }
+
+  .hero-graphic {
+    height: 250px;
+  }
+}
